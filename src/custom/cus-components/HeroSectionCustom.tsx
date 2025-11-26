@@ -73,7 +73,7 @@ export default function HeroSectionCustom() {
             <h2
               className={`${chicle.className} text-4xl md:text-5xl my-3 text-[#ea9244] md:text-white`}
             >
-              Grill Hut Junction
+              UK Ecommerce
             </h2>
 
             {/* Features */}
@@ -87,14 +87,14 @@ export default function HeroSectionCustom() {
                 No payment fees
               </li>
               <li className="flex items-center justify-center md:justify-start gap-2 text-[#5e8147] md:text-white">
-                <FaSmile className="text-[#5e8147] md:text-white" />
+                {/* <FaSmile className="text-[#5e8147] md:text-white" />
                 1235{" "}
                 <a
                   href="#"
                   className="underline text-[#5e8147] md:text-white hover:text-green-400"
                 >
                   Guest Recommendations
-                </a>
+                </a> */}
               </li>
             </ul>
 
@@ -106,7 +106,7 @@ export default function HeroSectionCustom() {
                 data-aos="fade-left"
                 className={`${chicle.className} bg-[#ea9244] border-white border-2 hover:bg-[#657f53] text-2xl text-white font-semibold px-6 py-1 rounded-xl transition text-center tracking-wide`}
               >
-                🍴 ORDER MENU
+                ORDER PRODUCTS
               </Link>
 
               <Link
@@ -114,7 +114,7 @@ export default function HeroSectionCustom() {
                 rel="noopener noreferrer"
                 className={`${chicle.className} bg-white text-[#ea9244] text-2xl font-bold px-6 py-1 rounded-xl border border-[#ea9244] hover:bg-[#5e8147] hover:text-white transition text-center`}
               >
-                Menu
+                All Products
               </Link>
             </div>
 

@@ -69,7 +69,7 @@ export default function BestOfMonth() {
             <FaStar /> Best of the Month
           </div>
           <p className="text-[#d24a0f] text-xs sm:text-sm mt-2">
-            The most ordered dishes of the last 30 days
+            The most sold products of the last 30 days
           </p>
           {/* <p className="text-gray-600 text-xs sm:text-sm mt-1">
             Fast alle Gerichte mit: <span className="font-semibold">Reis</span>

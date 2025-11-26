@@ -1,7 +1,7 @@
 export const SEO = {
-  title: "Grill Hut Junction – G. T. Road, Bhogpur, Punjab 144201",
+  title: "UK Ecommerce – ",
   description:
-    "Authentic food at Grill Hut , G. T. Road, Bhogpur, Punjab 144201. Order online for delivery ",
+    "",
 };
 
 
@@ -11,15 +11,15 @@ export const BRANDING = {
   offer_instruction: "",
   delivery_note: "Delivery is also available.",
   home_page_disclaimer:"",// "Food may differ from image.",
-  brand: "Grill Hut Junction",
+  brand: "UK Ecommerce",
   tag_line: "",
-  brand_name: "Grill Hut Junction ",
+  brand_name: "UK Ecommerce ",
    poweredBy: "Powered by",
     poweredByUrl: "http://www.gstadeveloper.com",
     copyright: {
       prefix: "Copyright ©",
       suffix: "All Rights Reserved by",
-      company: "Grill Hut Junction "
+      company: "UK Ecommerce "
     },
 
 
@@ -30,7 +30,7 @@ export const BRANDING = {
   copyright: {
     prefix: "Copyright ©",
     suffix: "All Rights Reserved by",
-    company: "Grill Hut Junction ",
+    company: "UK Ecommerce ",
   },
 },
 
@@ -38,8 +38,8 @@ export const BRANDING = {
 // Order complete
 
   order_complete_heading: "Your order is complete",
-  pickup_time: "Pickup: 20–25 minutes",
-  delivery_time: "Delivery time: 40–55 minutes",
+  pickup_time: "",
+  delivery_time: "",
 
 
   //admin sidebar
@@ -83,7 +83,7 @@ export const BRANDING = {
       title: "Quick Links",
       items: [
         { name: "Home", href: "/" },
-        { name: "Menu", href: "/menu" },
+        // { name: "Menu", href: "/menu" },
         { name: "About", href: "/about" },
         { name: "Contact", href: "/contact" },
         // { name: "Reservation", href: "/reservation" },
